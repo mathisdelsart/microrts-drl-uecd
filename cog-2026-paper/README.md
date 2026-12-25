@@ -6,8 +6,10 @@ contributions:
 > **Combining Spatial and Entity-Based Reasoning for Competitive
 > MicroRTS via U-Net and Transformers**
 
-Status: accepted at IEEE CoG 2026 (auxiliary short paper). The compiled
-PDF is shipped at [`cog_paper.pdf`](cog_paper.pdf).
+Published in the 2026 IEEE Conference on Games (CoG), Madrid, pp. 1–4:
+[DOI 10.1109/CoG67430.2026.11778701](https://doi.org/10.1109/CoG67430.2026.11778701).
+Accessible version: [hdl.handle.net/2078.5/278555](https://hdl.handle.net/2078.5/278555).
+The compiled PDF is shipped at [`cog_paper.pdf`](cog_paper.pdf).
 
 ## Layout
 
